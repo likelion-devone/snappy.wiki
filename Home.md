@@ -1,6 +1,4 @@
-Welcome to the snappy wiki!
-
-# DevOne팀의 개발 문화 😊
+# 😊 DevOne팀의 개발 문화 😊
 
 ## 💻 코드리뷰는 이렇게 진행해요! (PR)
 
