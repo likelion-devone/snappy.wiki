@@ -1,10 +1,9 @@
-<details>
-<summary>Issue 템플릿</summary>
-<div markdown="1">
+
+# 📝 Issue 템플릿
 
 ```
 ---
-name: "✅ Feature"
+name: "🔧 Feat"
 about: 기능구현 시 사용하시면 됩니다.
 title: ''
 labels: 기능개발
@@ -38,14 +37,7 @@ assignees: ''
 
 ```
 
-</div>
-</details>
-
-
-
-<details>
-<summary>PR 템플릿</summary>
-<div markdown="1">
+# 📝 PR 템플릿
 
 ```
 ### ▪️ 무엇을 위한 PR인가요?
@@ -74,6 +66,3 @@ close : #
 - Issue number close : # 에는 뒤에 번호를 붙여주면 생성해주었던 이슈가 닫힙니다! ex) close : #6
 
 ```
-
-</div>
-</details>
