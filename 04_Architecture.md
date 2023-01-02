@@ -1,7 +1,35 @@
 ## 📁 Architecture
 
 ```
-
+📦public
+📦src
+ ├─ 📂asset
+ ├─ 📂component
+ │  ├─ 📂Home
+ │  ├─ 📂Login
+ │  ├─ 📂Post
+ │  ├─ 📂Product
+ │  ├─ 📂Profile
+ │  └─ 📂common
+ ├─ 📂constant
+ ├─ 📂hook
+ ├─ 📂lib
+ │ ├─ 📂api
+ │ ├─ 📂auth
+ │ └─ 📂storage
+ ├─ 📂page
+ │ ├─ 📂404
+ │ ├─ 📂Chat
+ │ ├─ 📂Home
+ │ ├─ 📂Landing
+ │ ├─ 📂Login
+ │ ├─ 📂Post
+ │ ├─ 📂Product
+ │ ├─ 📂Profile
+ ├─ 📂style
+ ├─ 📂util
+ ├─ 📃App.jsx
+ └─ 📃index.jsx
 ```
 
 ## 📁 Directory
